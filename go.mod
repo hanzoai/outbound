@@ -1,4 +1,4 @@
-module github.com/hanzoai/outbound
+module hanzo.ai/outbound
 
 go 1.25.0
 
